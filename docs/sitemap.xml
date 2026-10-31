@@ -1,55 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kuberknots.com/about.html</loc>
-    <lastmod>2026-08-09T09:57:21.584Z</lastmod>
+    <loc>https://kuberknots.com/contact.html</loc>
+    <lastmod>2026-06-18T01:20:46.476Z</lastmod>
   </url>
   <url>
     <loc>https://kuberknots.com/index.html</loc>
-    <lastmod>2026-10-26T02:37:29.456Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-003.html</loc>
-    <lastmod>2026-10-20T05:13:22.588Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-008.html</loc>
-    <lastmod>2026-10-26T00:15:45.328Z</lastmod>
+    <lastmod>2026-10-31T22:17:12.811Z</lastmod>
   </url>
   <url>
     <loc>https://kuberknots.com/episodes/ep-002.html</loc>
-    <lastmod>2026-10-20T05:13:22.588Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-009.html</loc>
-    <lastmod>2026-10-26T02:24:23.346Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/contact.html</loc>
-    <lastmod>2026-06-18T08:32:34.788Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-006.html</loc>
-    <lastmod>2026-10-20T05:13:22.588Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-005.html</loc>
-    <lastmod>2026-10-20T05:13:22.588Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-007.html</loc>
-    <lastmod>2026-10-26T00:13:27.065Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kuberknots.com/episodes/ep-001.html</loc>
-    <lastmod>2026-10-20T05:13:22.588Z</lastmod>
+    <lastmod>2026-10-20T03:15:36.408Z</lastmod>
   </url>
   <url>
     <loc>https://kuberknots.com/episodes/ep-004.html</loc>
-    <lastmod>2026-10-20T05:13:22.588Z</lastmod>
+    <lastmod>2026-10-20T03:19:03.105Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-006.html</loc>
+    <lastmod>2026-10-20T03:30:03.844Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-009.html</loc>
+    <lastmod>2026-10-26T08:25:23.699Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-003.html</loc>
+    <lastmod>2026-10-20T03:16:29.860Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-005.html</loc>
+    <lastmod>2026-10-20T03:20:18.543Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-008.html</loc>
+    <lastmod>2026-10-26T08:25:23.698Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-001.html</loc>
+    <lastmod>2026-10-20T03:11:52.591Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-007.html</loc>
+    <lastmod>2026-10-26T08:25:23.698Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/episodes/ep-010.html</loc>
+    <lastmod>2026-10-31T22:17:12.810Z</lastmod>
   </url>
   <url>
     <loc>https://kuberknots.com/episodes.html</loc>
-    <lastmod>2026-10-26T02:38:21.724Z</lastmod>
+    <lastmod>2026-10-31T22:17:12.808Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kuberknots.com/about.html</loc>
+    <lastmod>2026-08-09T09:46:31.566Z</lastmod>
   </url>
 </urlset>
