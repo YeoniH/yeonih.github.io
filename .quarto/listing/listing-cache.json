@@ -1,12 +1,12 @@
 {
   "listingMap": {
+    "index.qmd": [
+      "episodes/*.qmd"
+    ],
     "episodes.qmd": [
       "episodes/ep-00[7-9].qmd",
       "episodes/ep-010.qmd",
       "episodes/ep-00[1-6].qmd"
-    ],
-    "index.qmd": [
-      "episodes/*.qmd"
     ]
   }
 }

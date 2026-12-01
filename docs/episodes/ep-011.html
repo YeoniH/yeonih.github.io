@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-01">
+
+<title>Critical Infrastructures: Cascading Effects and Resilience – Kuberknots</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../assets/img/kuberknots-logo.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d6b6174b1d82ecf45711fde289eaeef4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-3DVT40G7HH"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-3DVT40G7HH', { 'anonymize_ip': true});
+</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="https://kuberknots.com/" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/img/kuberknots-logo.png" alt="Kuberknots logo" class="navbar-logo light-content">
+    <img src="../assets/img/kuberknots-logo.png" alt="Kuberknots logo" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="https://kuberknots.com/">
+    <span class="navbar-title">Kuberknots | Voyage into Cybernetics</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../episodes.html"> 
+<span class="menu-text">Episodes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Critical Infrastructures: Cascading Effects and Resilience</h1>
+<p class="subtitle lead">Exploring cybersecurity, hidden interdependencies and the challenges of building resilient critical infrastructure in a hyperconnected world.</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">critical infrastructure</div>
+    <div class="quarto-category">cybersecurity</div>
+    <div class="quarto-category">systems of systems</div>
+    <div class="quarto-category">cascading failures</div>
+    <div class="quarto-category">resilience</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 1, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>
+/* Hide Quarto's automatically generated title/subtitle/date block on episode pages. */
+#title-block-header,
+.quarto-title-block {
+  display: none;
+}
+</style>
+<div class="episode-shell">
+<div class="episode-hero">
+<p class="eyebrow">
+Season 2 · Episode 11
+</p>
+<section id="critical-infrastructures-cascading-effects-and-resilience" class="level1">
+<h1>Critical Infrastructures: Cascading Effects and Resilience</h1>
+<p>What happens when individually reliable systems become collectively fragile? Professor Frank den Hartog explores how hidden interdependencies, cascading failures and diminishing visibility challenge the resilience of critical infrastructure, revealing why safeguarding essential services in a hyperconnected world requires not only technological innovation but also collective responsibility and new approaches to governance.</p>
+<section id="listen" class="level2 audio-card">
+<h2 class="anchored" data-anchor-id="listen">Listen</h2>
+<div class="listen-links" aria-label="Listen to this episode on external platforms">
+  <a class="listen-icon-link" href="https://open.spotify.com/episode/1tefmgmMPuHDVe9enyOG6h?si=wIGpTIe-S9iF1tP2p4X9qw" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">
+    <i class="bi bi-spotify" aria-hidden="true"></i>
+    <span class="visually-hidden">Spotify</span>
+  </a>
+  <a class="listen-icon-link" href="https://youtu.be/5Cfmy54DEj8" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube">
+    <i class="bi bi-youtube" aria-hidden="true"></i>
+    <span class="visually-hidden">YouTube</span>
+  </a>
+</div>
+</section>
+</section>
+</div>
+<section id="guest-speaker" class="level2">
+<h2 class="anchored" data-anchor-id="guest-speaker">Guest speaker</h2>
+<div class="speaker-card">
+<div class="speaker-photo">
+<p><img src="../assets/img/Frank_nobg.png" class="img-fluid" alt="portrait_frank"></p>
+</div>
+<section id="frank-den-hartog" class="level3 speaker-bio">
+<h3 class="anchored" data-anchor-id="frank-den-hartog">Frank den Hartog</h3>
+<p>Professor Frank den Hartog is Research Chair in Critical Infrastructure at the University of Canberra. His research focuses on cybersecurity and resilience of critical infrastructure, complex wireless networks, the Industrial Internet of Things (IIoT), and cyber-physical systems. With extensive experience across industry and academia, he previously worked at Dutch telecommunications company KPN, where he pioneered research in home networking and IoT. From 2003 to 2016, he was a Senior Scientist at the Netherlands Organisation for Applied Scientific Research (TNO), investigating future internet architectures and heterogeneous consumer networks. He has also held academic positions at the Australian National University (ANU) and the University of New South Wales (UNSW), including Associate Professor and Deputy Head of School (Education) at UNSW. He holds a PhD in physics from Leiden University and an MSc from Eindhoven University of Technology. His contributions span international collaborative research, telecommunications standards, patents and peer-reviewed publications.</p>
+</section>
+</div>
+</section>
+<section id="quick-quiz" class="level2">
+<h2 class="anchored" data-anchor-id="quick-quiz">Quick quiz</h2>
+
+<div class="quiz-card interactive-quiz">
+  <div class="quiz-stage" aria-live="polite"></div>
+
+  <script type="application/json" class="quiz-data">
+  [
+    {
+      "question": "Why can a network of individually reliable systems still be vulnerable to large-scale cascading failures?",
+      "options": [
+        {
+          "text": "Individual systems become less reliable as they grow older.",
+          "correct": false,
+          "feedback": "Ageing infrastructure can introduce vulnerabilities, but even newly developed and individually reliable systems can experience cascading failures through their interdependencies."
+        },
+        {
+          "text": "Hidden interdependencies can create unexpected pathways through which failures propagate and amplify.",
+          "correct": true,
+          "feedback": "Exactly! Reliability at the component level does not guarantee reliability at the system level. Hidden dependencies, single points of failure and positive feedback loops can amplify local disturbances across an interconnected network."
+        },
+        {
+          "text": "Modular systems are inherently less reliable than monolithic systems.",
+          "correct": false,
+          "feedback": "Not necessarily. Modularity can help contain failures. The challenge lies in understanding and managing the dependencies between modules and systems."
+        },
+        {
+          "text": "Cascading failures occur primarily because of malicious cyberattacks.",
+          "correct": false,
+          "feedback": "Cyberattacks are one possible trigger, but cascading failures can also arise from technical faults, software updates and other non-malicious disturbances."
+        }
+      ]
+    },
+    {
+      "question": "Which of the following best illustrates resilience, as distinguished from prevention in this episode?",
+      "options": [
+        {
+          "text": "Installing security software to prevent unauthorised access.",
+          "correct": false,
+          "feedback": "This is primarily a preventative measure. It aims to reduce the likelihood of a security incident occurring."
+        },
+        {
+          "text": "Testing software updates before deploying them.",
+          "correct": false,
+          "feedback": "Software testing is an important preventative measure that helps reduce the likelihood of introducing faults."
+        },
+        {
+          "text": "Identifying vulnerabilities before they can be exploited.",
+          "correct": false,
+          "feedback": "Identifying vulnerabilities supports prevention. Resilience, as discussed in this episode, focuses on managing the consequences once an incident occurs."
+        },
+        {
+          "text": "Maintaining essential services through backup systems when a failure occurs.",
+          "correct": true,
+          "feedback": "Exactly! Resilience involves minimising the impact and duration of a disruption. Redundancy, diversity and automatic handover mechanisms can help maintain essential services and support recovery."
+        }
+      ]
+    },
+    {
+      "question": "Why does Frank describe software as both a problem and a solution for critical infrastructure?",
+      "options": [
+        {
+          "text": "Software can introduce new vulnerabilities while also enabling monitoring, vulnerability detection and automated recovery.",
+          "correct": true,
+          "feedback": "Exactly! Software introduces new dependencies and potential vulnerabilities, but it can also improve system visibility, enable automated recovery and help detect emerging threats. The cybernetic challenge is to understand and manage this balance."
+        },
+        {
+          "text": "Software improves operational efficiency but has little influence on system resilience.",
+          "correct": false,
+          "feedback": "Software can play a significant role in resilience through monitoring, automated handover and system recovery, as well as introducing new vulnerabilities."
+        },
+        {
+          "text": "Software-based systems are easier to secure because their behaviour is fully predictable.",
+          "correct": false,
+          "feedback": "Complex software systems can contain hidden vulnerabilities and dependencies, making their collective behaviour difficult to predict."
+        },
+        {
+          "text": "Software reduces the need for coordination between infrastructure operators.",
+          "correct": false,
+          "feedback": "Increasing software dependence and connectivity can make coordination between operators and other stakeholders even more important."
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <noscript>
+    <p>This quiz needs JavaScript to reveal questions and answer feedback interactively.</p>
+  </noscript>
+</div>
+
+</section>
+<section id="transcript" class="level2">
+<h2 class="anchored" data-anchor-id="transcript">Transcript</h2>
+<details class="transcript-toggle" tabindex="0">
+<summary>
+Open transcript
+</summary>
+<div class="transcript-content">
+<p>Sungyeon: So today I am very delighted to welcome Professor Frank den Hartog, Research Chair in Critical Infrastructure at the University of Canberra. His research focuses on the challenges of managing critical infrastructure in an increasingly interconnected world. Welcome, Frank!</p>
+<p>Frank: Thank you for having me. It’s an honour.</p>
+<p>Sungyeon: Thank you so much for your time to do this with me. I am very looking forward to exploring cybersecurity, cascading failures and resilience with you over the next half an hour or so. But before we dive into the nitty-gritty of the technical side of things, I’d like to start with the very basics. So every day, we rely on electricity, telecommunications, transport and digital services. But I guess we rarely stop to think about the enormous infrastructure that makes all of this possible. So my first question is, what makes an infrastructure critical? How did you come to study these systems?</p>
+<p>Frank: So you thought that was an easy question to start with? It’s not! It’s interesting because this type of infrastructure has been around for maybe 200 years now. But it’s only since 10, 15 years that we really start talking about critical infrastructure as a concept. And if you look up definitions, so a good definition is provided by the Critical Infrastructure Security Centre of the Department of Home Affairs. We have that. And when you look it up, you find a very, very long sentence actually. And if I would summarise it, it’s basically all infrastructure, in case its availability is being degraded, that would have a significant impact on our society. And that immediately begs the question, like, is it about the infrastructure or, as you said before, about actually the services that the infrastructure support? If it’s not about the availability of the infrastructure, it’s about providing availability of those services on a minute-by-minute basis, because that’s how much dependent our society have become of those.</p>
+<p>Sungyeon: Exactly. Was there any kind of special motivation for you to pursue this kind of career in researching this kind of domain?</p>
+<p>Frank: Well, I had a long history in telecommunications in Europe before coming to Australia 10 years ago. And I’ve seen that transformation of a telecommunication network just being there for landline telephony into something becoming much more complicated and complex, supporting many, many more services. And at the same time, still having that function of supporting critical communication services for, say, 000 purposes. And so I thought that was really fascinating how everything changed in those 30 years. And so here in Canberra I got the opportunity to make that a topic of my study and to start a group on that.</p>
+<p>Sungyeon: Right. I think you just mentioned about some of the changes in that kind of infrastructure domain. So could you walk us through how the ways we design, operate, and govern these systems have changed over time.</p>
+<p>Frank: Lots of things have changed. Probably the biggest change is the role that IT and software and digital communication have taken a role in how we design and operate and manage that infrastructure. And that in a changing business landscape where critical infrastructure is not per definition governed as a government body, as an independent or private organisation. And that in an increasingly globalising economy where all those critical infrastructures also have become dependent on each other and on what happens in other countries. And where operators started focusing on just their core task and outsourcing everything else to a supply chain. When I started in telecommunication, a typical example was AT&amp;T in the US. They offer telephony to the customers, but they operated the network, they provided the service. They also did all the research themselves, and they provided and built all the hardware themselves. They did everything in the whole chain. And that started by government regulation, which I’m pretty sure we’ll discuss later. That started to fall apart and the company was separated in different sub-companies and a competition was being introduced. And that was the model for many other telecommunication service providers to operate in other countries and also other critical infrastructure providers. Railways, utilities and all went through that same change of system.</p>
+<p>Sungyeon: I see. So the systems, such a complex system becomes more and more modular, being part of the bigger system, etc.</p>
+<p>Frank: Correct.</p>
+<p>Sungyeon: That’s how it all changed.</p>
+<p>Frank: So for monolithic systems, we go to modular systems. For modular systems, we go to systems of systems. And from systems of systems, we go to globally connected, organically grown systems of systems that span multiple domains.</p>
+<p>Sungyeon: Exactly. As you just described, I think they are only becoming more and more interconnected, or even hyper-connected, shaped in part by decades of business decisions in such a way. Right. So on one hand, if we think about connections, connecting different systems can make them more efficient and enable all sorts of new capabilities with so-called network effects. But on the other hand, those same connections can also make them more vulnerable to failure, right? So, I imagine there’s something of a double-edged sword here. How can a seemingly local failure at one point cascade through a much larger system? And what exactly determines whether that failure remains contained or spreads?</p>
+<p>Frank: That’s a million-dollar question. It’s really the core of the research that I’m doing at the moment in various different use cases. But look, the root cause of cascading failure in many ways is the fact that we lost visibility and control over that large system of systems, particularly those dependencies are often not known. And if they are unknown, it’s very hard to quantify them. So the global systems of systems is now a collection of individual systems that are individually often well-designed and have high availability.</p>
+<p>Sungyeon: That’s right, yeah.</p>
+<p>Frank: But the dependencies are much less known. And so that creates on a level of systems of systems that creates things like single point of failures that nobody knows because from every single IT system you don’t see them. It creates things like large positive feedback loops where effects amplify each other through the system. It creates multiplying effects where a simple failure then exponentially multiplies itself through the whole network. So there’s a whole bunch of effects that we only start understanding now. And some are we need to be able to find them, get them under control, quantify them, put in circuit breakers, get rid of the single point of failures. There’s lots of work to do before we can really say that we minimised the chance of these failures to happen to something which is acceptable to all stakeholders.</p>
+<p>Sungyeon: Yeah, absolutely. Then it does make me wonder whether identifying all the interdependencies or relationships between system components can then lead us to find a way of regulating the whole system safely? Like, so just to rephrase my question, if we find a mathematical form of those, form of describing such relationships between components of a system, then can we safely govern the whole system?</p>
+<p>Frank: I don’t think so.</p>
+<p>Sungyeon: Still, there is still something.</p>
+<p>Frank: I think models will work to find and optimise the real systems up to a certain level. But we, just like 100% cybersecurity doesn’t exist, 100% resilience doesn’t exist either. I am already happy if all stakeholders agree with each other to which level we have minimised the chance of large failures. And also that when something happens, have we invested enough in the resilience measures? And do we also know who is going to pay for the recovery?</p>
+<p>Sungyeon: That’s right, yeah.</p>
+<p>Frank: So there’s a lot of things that need to be worked out on this one. And we only started with that. And I firmly believe that the type of modelling that also happens here in the School of Cybernetics is going to be a very important part of the solution, but only a small part still.</p>
+<p>Sungyeon: So reflecting on some of the recent incidents, such as Microsoft service outage and the US ground stop for flights, we’ve seen such major disruptions a lot of times from the past. Could you tell us a little bit about what we have experienced so far and what have changed and what is still really, really challenging to change?</p>
+<p>Frank: Yeah. So when I talk to critical infrastructure operators in general, they typically highlight 5 types of failures, they are very aware that they need to deal with and minimise the effect on it. The first one, the first two ones are probably, that’s business as usual for them, which would be things like natural disasters and military defence. And the three new ones are much more related to IT, cybersecurity, and cascade failures. Those are the new ones that came up in the past 30 years. And when it’s about IT and communications, the examples that you just gave was the outlook failure and also the grounding of the US flights. They’re typical examples of where the large IT systems had a single point of failure. Nobody really realised that they were there. And then something failed. It’s typically triggered by somebody trying to change something. So you try to upgrade even if it’s a small module, something goes wrong and then it spreads to the whole country. It’s typically how these three things happen. Cybersecurity is when a malicious intent is involved. So when something bad is triggered, ransomware attacks, for instance, are still a big issue in critical infrastructure. And lastly, indeed, the cascading failures that we were discussing. The last three are really new. And critical infrastructure providers trying to trying to grapple with that we don’t have the tools yet, and we as academics we have a huge opportunity to help them with those new types of threats.</p>
+<p>Sungyeon: Yeah, indeed. So, even though their immediate causes might be different, do these kinds of events reveal about the deeper vulnerabilities of modern infrastructure?</p>
+<p>Frank: I think so. There’s a couple of things I’m a bit worried about. I still see that all these events are being discussed and treated in isolation. There are not many people who say, okay, look, these types of failures are happening more and more. Is there something more structural and deeper behind it?</p>
+<p>Sungyeon: Yeah, right, yeah.</p>
+<p>Frank: I’m quite upset with the discussion in the industry and in the media still staying quite superficial and not asking for the deeper reasons, the deeper vulnerabilities behind it. Particularly because, as I tried to explain before, it’s that there are more commonalities between these failures than you think. On the surface, they look different. In the essence, they are not; Very similar. And that’s something I already noticed, particularly after the CrowdStrike event in 2024, which was massive. It was a global scale. And although I think nobody died directly because of this event, the financial and other damage of that event was, bigger than we’ve ever seen before. And then after that, we just went on as nothing has happened.</p>
+<p>Sungyeon: Yeah, exactly.</p>
+<p>Frank: I thought, “huh?!”</p>
+<p>Sungyeon: And also, even if we find a way to fix that kind of problem at the point of incident, I don’t know whether there has been any kind of reports of using that solution to prevent any kind of to-be-bigger or a really serious problem.</p>
+<p>Frank: No.&nbsp;So often the discussion then goes through like, oh yeah, we had to test a bit of software better. Yeah, sure. But there’s a way more than this. So I agree with you. It does reveal many deeper vulnerabilities.</p>
+<p>Sungyeon: I see. Yep.</p>
+<p>Frank: And some of the we already discussed before. But it’s only a few people who really realise that this is something we need to be looking at in a more fundamental way.</p>
+<p>Sungyeon: To take it more seriously.</p>
+<p>Frank: Yeah, exactly.</p>
+<p>Sungyeon: Yeah, interesting. Just out of curiosity, in terms of collective intelligence or in terms of using collective intelligence, has there been any kind of approach of using general public’s engagement to tackle this kind of problem. Say, there might be some software or an online platform which is designed to have public’s participation to tweak this and that to see or simulate a system and identify some of the failure points, etc.</p>
+<p>Frank: I haven’t seen that before. It could be a good idea. That said, I think the problem is probably too complicated for that. One reason is that what we’re talking about here is, I would guess, a typical cybernetic system where it’s not just about technology, it’s also about regulation. It’s about business and business cases. It’s about the society is large of what we find important. And it’s about natural defence. It has all these different sides. And it will need input from all these different stakeholders. So it’s a complex systems engineering question, I would say systems of systems engineering question, as well as a difficult regulation and political question. And it really goes back to the deepest question of what are those critical services that we as a society find critical and depend on? And may even different from maybe different from country to country and from culture to culture. Some cultures probably think that social media has become a critical service and other cultures will be less the case. But so, I would expect at least on that level of society a clear discussion about, okay, what are these critical services that we really rely on? And what is the infrastructure that needs to be protected to protect the availability of those services? And how do we organise the operation and the design and the management of that critical infrastructure. A typical example is, let’s say, the Telsa outage earlier this year. And it’s only after an outage happens that then the discussion is largely about 000. So, but then I would have, I would like to see that discussion before an outage happens about, okay, what is really the critical service that we need to have that infrastructure to support? And for telecommunications, apparently, it’s largely about 000. Well, then you can start a discussion with all the stakeholders about, okay, what do we do if we find it important to find to keep telecommunications as a private enterprise, what do we need to do as a society from a technology perspective, et cetera, to take at least care that that critical service gets to an availability level of say 5 nines, 99.999%, which means not more than 5 minutes of outage per year, which sounds to me like acceptable for 000 services. And other services can then have a lesser availability. But that discussion – we need to have that.</p>
+<p>Sungyeon: I see. Even before having a critical, like serious incident.</p>
+<p>Frank: Correct. And then, after we have the discussion on an expert level, that’s probably then the moment where you can start involving the wider public.</p>
+<p>Sungyeon: To inform them.</p>
+<p>Frank: Correct.</p>
+<p>Sungyeon: Yeah, exactly. Yeah, I am totally with you. And I guess we can also talk about cybersecurity in that kind of perspective. So when it comes to cybersecurity, we often understand it as preventing attacks or keeping intruders out in advance. And as an aside, many people mistake the School of Cybernetics as a department dedicated to cybersecurity, although it’s actually much more than that.</p>
+<p>Frank: Fascinating! The term “cybernetics” is much older than the term “cybersecurity”.</p>
+<p>Sungyeon: Exactly. That’s right. So I wonder if it’s possible to design systems that remain functional even when components fail or security is compromised. So what does resilience mean in practice?</p>
+<p>Frank: I actually finished a body of research on exactly that question and published a white paper on that last week. And What we see with critical infrastructure operators is that often resilience is the last thing they think about. So we researched a whole bunch of use cases in the past and then looked at the investments that happened after an event happened, like Colonial Pipeline or Optus Outage or a CrowdStrike. And we see that by far most investments go into preventative measures. Prevent from happening before. And much less so into resilience, where we define resilience as everything you do after an event has a success. And what you want to do is you want to minimise the impact of the event, and you want to minimise the duration of that event before you come back online. So there are many ways which you then can invest in resilience. And it’s a hard question because in many ways, you are investing in things like redundancy, diversity, automatic handover, and …</p>
+<p>Sungyeon:<br>
+Probably delivering services.</p>
+<p>Frank: Yeah, so the focus in the end should be on at least delivering that critical service onto a minimum level. And as I said before, one first needs to have a discussion about what that means. Otherwise, you don’t know what to design on. So imagine that you would say, okay, I want to have at least 000 going. Then you can start thinking about, okay, what does it mean for extra investments that I need to do in redundancy, in diversity, into additional capacity, into handover mechanisms, whatever. And then you have to start a discussion on, okay, what does it mean in terms of costs and how, as a society, are we going to collectively bear those costs? So you get that discussion and it will be a political discussion too. Because from a commercial perspective, you’re investing in a lot of additional capacity, which you’re hardly ever going to use. So from an accountancy perspective, that actually doesn’t really look good on your sheets.</p>
+<p>Sungyeon: Yeah, unfortunately.</p>
+<p>Frank: You see? So that’s what makes resilience a much broader cybernetic discussion in my perspective. And we only come to start having that discussion now.</p>
+<p>Sungyeon: Yeah, right. So many critical infrastructures are expected to deliver essential services for the public good, yet, as you just pointed out, they’re also operated under commercial pressures. So how do we reconcile short-term incentives for efficiency and profitability with the long-term need for reliability and resilience?</p>
+<p>Frank: To be honest, that’s probably the question that I find it hardest to answer. The easy answer would probably be, you know, you have to design a mechanism of accountability.</p>
+<p>Sungyeon: Accountability.</p>
+<p>Frank: Yeah. But for long-term investments and long-term effects, it’s very hard to do. Because people come, people go; organisations come, organisations go. It’s going to be very hard to build a mechanism of accountability for something that’s a long-term investment for the good of society. So, I’m pretty sure in all these discussions that I suggested that we should have as a society, that will probably be the hardest one. That said, you know, well, we people have been very resilient.</p>
+<p>Sungyeon: Yeah, true.</p>
+<p>Frank: As a society, we are dealing with much harder problems, even just like climate change, which is a very typical one.</p>
+<p>Sungyeon: And pandemics?</p>
+<p>Frank: The pandemics; a pandemic is a good one because how do you, up to a certain level, prevent pandemics from happening, but also put in a resilience for when pandemics happen, because they will happen, and somehow put in that long-term resilience in society. It’s hard to do. And as I said, climate change is another one. You see that as a global community, we sort of slowly work away towards something that we can work with. And I guess this critical infrastructure, these will be similar discussions. And probably somewhat easier because in most ways they will, there is an international and global component to them, as we’ve seen with, say, particularly the CrowdStrike event. But I think in most ways it’s a national discussion rather than an international discussion.</p>
+<p>Sungyeon: So in my view, AI, automation and increasingly software-defined infrastructure promise to make systems smarter and more adaptive. So, do you see these developments primarily as opportunities for greater resilience or more of something that could introduce new forms of dependence and systemic risk?</p>
+<p>Frank: So, I’ve been… that question is being asked quite often, and the short answer is “software is a problem and software is a solution”. And so, yes, with every function you add in software or not to an existing system or systems or systems, you will add another vulnerability and another attack factor. I mean, that’s impossible to prevent. But at the same time, software can also be used to find vulnerabilities, automatic resilience and automatic system healing, monitoring and observability of your system, etc. So, the decision you make is always a balance in terms of its benefit, the benefits that sovereignty provides versus the vulnerabilities and the threats that you introduce. The key message I want to provide today is that it’s all about being on top of this. So, knowing what the benefits are and also knowing what your threats are, stay in control of them, put in mitigating measures, compensating measures, resilience, preventative, whatever, but at least, stay on top of it and be able to communicate it towards stakeholders so that everybody is on the same page on this one and has an agreement. I also think, and that’s another message I try to convey, is that for this type of applications, for critical services, critical infrastructure, we need to change the way we produce, test and implement software. Because in the past, it’s mostly about time to market, more features, convenience, costs, reuse of existing modules, and much less so on secure coding, on stability. The idea was always if something wrong with the software, we will patch it later. But that doesn’t hold anymore, particularly not with AI. We haven’t talked about AI yet. And particularly not with AI on the horizon where AI will be able to find those vulnerabilities much quicker than we can patch.</p>
+<p>Sungyeon: Exactly.</p>
+<p>Frank: So, this is really a call to the software industry and the IT industry to start, particularly when it comes for to implementations in critical infrastructure to spend more efforts and more resources on security and availability and stability and quality in general.</p>
+<p>Sungyeon: Yeah, absolutely. And I think you just highlighted the importance of being informed of, say, what we are doing well and also where the vulnerabilities are lying. And especially with the advent of high performing AI, we are often facing with some of those ignorant issues that have been well-hidden, but poof! Surfacing out by using AI. So, for instance, one of the recent incidents was about PHP. So could you tell me a little bit about that?</p>
+<p>Frank: PHP is, I find it an example of something broader. When I teach my students at the University of Canberra, one of the exercises I always give them is, you know, taking an operating system, any operating system you like. Look up how many millions of lines of code are in there, or a good estimate of it. You typically talk about 10s of millions or so. And now look up how many coding mistakes there are typically for every thousand lines of code, which is about 10. People have done research on this. So then you can make an estimate about how many coding mistakes there are probably somewhere in one of those operating systems. Then look up in the CVE database about how many vulnerabilities have been found. And what you find is just a percent or something. It’s a very small portion of the amount of coding mistake. And not every coding mistake leads to a vulnerability, but many of them do. So it gives you an idea about how many of those vulnerabilities are still in any software package, take PHP, but anything larger too. How many vulnerabilities are in there that actually nobody has found yet? And now with AI, those vulnerabilities are found one after the other very fast. And I think it’s a good thing. It confronts us with the fact that over those past decades we have built up such a technical depth on software that’s not really fit for purpose anymore, that there’s now an increased urge into modernising our whole IT estate to IT that’s more secure, more stable and higher quality, etc. So, I’m an optimist in that sense. I’m optimist that the problems that we always knew were there are now really being exposed, and I think that will help us in increasing the urgency to get rid of all legacy and end-of-life systems, because we know that they’re so insecure we can’t patch them fast enough anymore.</p>
+<p>Sungyeon: Yeah, thank you so much for your insightful advice.</p>
+</div>
+</details>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<button class="kk-back-to-top" id="kk-back-to-top" type="button" aria-label="Move to top" title="Move to top" style="--kk-back-to-top-bottom: clamp(5rem, 9vw, 5rem);">
+  <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
+  <span class="visually-hidden">Move to top</span>
+</button>
+
+<script>
+(function () {
+  function onReady(callback) {
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", callback);
+    } else {
+      callback();
+    }
+  }
+
+  function setupBackToTop() {
+    const button = document.getElementById("kk-back-to-top");
+    if (!button) return;
+
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    function updateVisibility() {
+      if (window.scrollY > 420) {
+        button.classList.add("is-visible");
+      } else {
+        button.classList.remove("is-visible");
+      }
+    }
+
+    button.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion.matches ? "auto" : "smooth"
+      });
+    });
+
+    updateVisibility();
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+  }
+
+  function setupTranscriptToggles() {
+    const detailsBlocks = document.querySelectorAll("details");
+
+    detailsBlocks.forEach(function (details) {
+      const summary = details.querySelector("summary");
+      const summaryText = summary ? summary.textContent.toLowerCase() : "";
+      const isTranscript = details.classList.contains("transcript-toggle") || summaryText.includes("transcript");
+
+      if (!isTranscript || details.dataset.clickAnywhereReady === "true") return;
+
+      details.classList.add("transcript-toggle");
+      details.dataset.clickAnywhereReady = "true";
+
+      if (!details.hasAttribute("tabindex")) {
+        details.setAttribute("tabindex", "0");
+      }
+
+      details.addEventListener("click", function (event) {
+        if (!(event.target instanceof Element)) return;
+
+        const interactiveElement = event.target.closest("summary, a, button, input, textarea, select, label, audio, video");
+        if (interactiveElement) return;
+
+        details.open = !details.open;
+        event.preventDefault();
+      });
+
+      details.addEventListener("keydown", function (event) {
+        if (event.target !== details) return;
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          details.open = !details.open;
+        }
+      });
+    });
+  }
+
+  function setupInteractiveQuizzes() {
+    document.querySelectorAll(".interactive-quiz").forEach(function (quiz) {
+      if (quiz.dataset.quizReady === "true") return;
+
+      const dataElement = quiz.querySelector(".quiz-data");
+      const stage = quiz.querySelector(".quiz-stage");
+      if (!dataElement || !stage) return;
+
+      let questions;
+      try {
+        questions = JSON.parse(dataElement.textContent);
+      } catch (error) {
+        stage.textContent = "The quiz could not be loaded. Please check the quiz JSON.";
+        return;
+      }
+
+      if (!Array.isArray(questions) || questions.length === 0) return;
+
+      quiz.dataset.quizReady = "true";
+      let currentIndex = 0;
+
+      function renderQuestion() {
+        const question = questions[currentIndex];
+        stage.innerHTML = "";
+
+        const progress = document.createElement("p");
+        progress.className = "quiz-progress";
+        progress.textContent = "Question " + (currentIndex + 1) + " of " + questions.length;
+        stage.appendChild(progress);
+
+        const heading = document.createElement("h3");
+        heading.className = "quiz-question";
+        heading.textContent = question.question;
+        stage.appendChild(heading);
+
+        const options = document.createElement("div");
+        options.className = "quiz-options";
+        options.setAttribute("role", "list");
+        stage.appendChild(options);
+
+        const feedback = document.createElement("p");
+        feedback.className = "quiz-feedback";
+        feedback.setAttribute("role", "status");
+        feedback.setAttribute("aria-live", "polite");
+
+        const controls = document.createElement("div");
+        controls.className = "quiz-controls";
+
+        question.options.forEach(function (option, optionIndex) {
+          const button = document.createElement("button");
+          button.className = "quiz-option";
+          button.type = "button";
+          button.textContent = option.text;
+          button.addEventListener("click", function () {
+            handleAnswer(optionIndex, question, options, feedback, controls);
+          });
+          options.appendChild(button);
+        });
+
+        stage.appendChild(feedback);
+        stage.appendChild(controls);
+      }
+
+      function handleAnswer(selectedIndex, question, optionsContainer, feedback, controls) {
+        const buttons = Array.from(optionsContainer.querySelectorAll(".quiz-option"));
+        const selected = question.options[selectedIndex];
+        const correctIndex = question.options.findIndex(function (option) {
+          return option.correct === true;
+        });
+        const correct = question.options[correctIndex];
+
+        buttons.forEach(function (button, index) {
+          button.disabled = true;
+          button.setAttribute("aria-disabled", "true");
+
+          if (index === correctIndex) {
+            button.classList.add("is-correct");
+          }
+          if (index === selectedIndex && selected.correct !== true) {
+            button.classList.add("is-incorrect");
+          }
+        });
+
+        const feedbackPrefix = selected.correct ? "" : "Not quite.";
+        const feedbackText = selected.feedback || (selected.correct ? "That is the best answer." : "The highlighted answer is the best fit.");
+        const correctText = selected.correct ? "" : " Correct answer: " + correct.text;
+        feedback.textContent = feedbackPrefix + " " + feedbackText + correctText;
+
+        controls.innerHTML = "";
+        const nextButton = document.createElement("button");
+        nextButton.type = "button";
+        nextButton.className = "quiz-next";
+        nextButton.textContent = currentIndex < questions.length - 1 ? "Next question" : "Restart quiz";
+        nextButton.addEventListener("click", function () {
+          if (currentIndex < questions.length - 1) {
+            currentIndex += 1;
+          } else {
+            currentIndex = 0;
+          }
+          renderQuestion();
+        });
+        controls.appendChild(nextButton);
+      }
+
+      renderQuestion();
+    });
+  }
+
+  onReady(function () {
+    setupBackToTop();
+    setupTranscriptToggles();
+    setupInteractiveQuizzes();
+  });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/kuberknots\.com\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><strong>Kuberknots | Voyage into Cybernetics</strong><br>
+A podcast exploring cybernetics — all about communication, control, and complex systems — through accessible expert conversations.</p>
+</div>   
+    <div class="nav-footer-center">
+<div class="supporter-logos" aria-label="Kuberknots supporters">
+<p><strong class="supporter-label">Supported by</strong></p>
+<p><a class="supporter-logo-link" href="http://cybernetics.anu.edu.au/" aria-label="ANU School of Cybernetics"> <img class="supporter-logo" src="../assets/img/logo_anu-socy.png" alt="ANU School of Cybernetics logo"> </a></p>
+<p><a class="supporter-logo-link" href="https://www.ieeesmc.org/" aria-label="IEEE Systems, Man and Cybernetics Society"> <img class="supporter-logo" src="../assets/img/logo_ieee-smc.jpg" alt="IEEE Systems, Man and Cybernetics Society logo"> </a></p>
+</div>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@Kuberknots" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-youtube" role="img" aria-label="Kuberknots on YouTube">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://open.spotify.com/show/4P1quzGHiM1mXM653Bmk1i" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-spotify" role="img" aria-label="Kuberknots on Spotify">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/company/kuberknots/" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-linkedin" role="img" aria-label="Kuberknots on LinkedIn">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,373 @@
+---
+title: "Critical Infrastructures: Cascading Effects and Resilience"
+subtitle: "Exploring cybersecurity, hidden interdependencies and the challenges of building resilient critical infrastructure in a hyperconnected world."
+date: "2026-12-01"
+image: "../assets/img/Ep011_Thumbnail.png"
+categories: [critical infrastructure, cybersecurity, systems of systems, cascading failures, resilience]
+comments: false
+---
+
+```{=html}
+<style>
+/* Hide Quarto's automatically generated title/subtitle/date block on episode pages. */
+#title-block-header,
+.quarto-title-block {
+  display: none;
+}
+</style>
+```
+
+::: {.episode-shell}
+::: {.episode-hero}
+<p class="eyebrow">Season 2 · Episode 11</p>
+
+# Critical Infrastructures: Cascading Effects and Resilience
+
+What happens when individually reliable systems become collectively fragile? Professor Frank den Hartog explores how hidden interdependencies, cascading failures and diminishing visibility challenge the resilience of critical infrastructure, revealing why safeguarding essential services in a hyperconnected world requires not only technological innovation but also collective responsibility and new approaches to governance.
+
+
+::: {.audio-card}
+## Listen
+
+```{=html}
+<div class="listen-links" aria-label="Listen to this episode on external platforms">
+  <a class="listen-icon-link" href="https://open.spotify.com/episode/1tefmgmMPuHDVe9enyOG6h?si=wIGpTIe-S9iF1tP2p4X9qw" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">
+    <i class="bi bi-spotify" aria-hidden="true"></i>
+    <span class="visually-hidden">Spotify</span>
+  </a>
+  <a class="listen-icon-link" href="https://youtu.be/5Cfmy54DEj8" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube">
+    <i class="bi bi-youtube" aria-hidden="true"></i>
+    <span class="visually-hidden">YouTube</span>
+  </a>
+</div>
+```
+:::
+:::
+
+## Guest speaker
+
+::: {.speaker-card}
+::: {.speaker-photo}
+![](../assets/img/Frank_nobg.png){fig-alt="portrait_frank"}
+:::
+
+::: {.speaker-bio}
+### Frank den Hartog
+
+Professor Frank den Hartog is Research Chair in Critical Infrastructure at the University of Canberra. His research focuses on cybersecurity and resilience of critical infrastructure, complex wireless networks, the Industrial Internet of Things (IIoT), and cyber-physical systems.
+With extensive experience across industry and academia, he previously worked at Dutch telecommunications company KPN, where he pioneered research in home networking and IoT. From 2003 to 2016, he was a Senior Scientist at the Netherlands Organisation for Applied Scientific Research (TNO), investigating future internet architectures and heterogeneous consumer networks.
+He has also held academic positions at the Australian National University (ANU) and the University of New South Wales (UNSW), including Associate Professor and Deputy Head of School (Education) at UNSW.
+He holds a PhD in physics from Leiden University and an MSc from Eindhoven University of Technology. His contributions span international collaborative research, telecommunications standards, patents and peer-reviewed publications.
+
+:::
+:::
+
+
+## Quick quiz
+
+```{=html}
+
+<div class="quiz-card interactive-quiz">
+  <div class="quiz-stage" aria-live="polite"></div>
+
+  <script type="application/json" class="quiz-data">
+  [
+    {
+      "question": "Why can a network of individually reliable systems still be vulnerable to large-scale cascading failures?",
+      "options": [
+        {
+          "text": "Individual systems become less reliable as they grow older.",
+          "correct": false,
+          "feedback": "Ageing infrastructure can introduce vulnerabilities, but even newly developed and individually reliable systems can experience cascading failures through their interdependencies."
+        },
+        {
+          "text": "Hidden interdependencies can create unexpected pathways through which failures propagate and amplify.",
+          "correct": true,
+          "feedback": "Exactly! Reliability at the component level does not guarantee reliability at the system level. Hidden dependencies, single points of failure and positive feedback loops can amplify local disturbances across an interconnected network."
+        },
+        {
+          "text": "Modular systems are inherently less reliable than monolithic systems.",
+          "correct": false,
+          "feedback": "Not necessarily. Modularity can help contain failures. The challenge lies in understanding and managing the dependencies between modules and systems."
+        },
+        {
+          "text": "Cascading failures occur primarily because of malicious cyberattacks.",
+          "correct": false,
+          "feedback": "Cyberattacks are one possible trigger, but cascading failures can also arise from technical faults, software updates and other non-malicious disturbances."
+        }
+      ]
+    },
+    {
+      "question": "Which of the following best illustrates resilience, as distinguished from prevention in this episode?",
+      "options": [
+        {
+          "text": "Installing security software to prevent unauthorised access.",
+          "correct": false,
+          "feedback": "This is primarily a preventative measure. It aims to reduce the likelihood of a security incident occurring."
+        },
+        {
+          "text": "Testing software updates before deploying them.",
+          "correct": false,
+          "feedback": "Software testing is an important preventative measure that helps reduce the likelihood of introducing faults."
+        },
+        {
+          "text": "Identifying vulnerabilities before they can be exploited.",
+          "correct": false,
+          "feedback": "Identifying vulnerabilities supports prevention. Resilience, as discussed in this episode, focuses on managing the consequences once an incident occurs."
+        },
+        {
+          "text": "Maintaining essential services through backup systems when a failure occurs.",
+          "correct": true,
+          "feedback": "Exactly! Resilience involves minimising the impact and duration of a disruption. Redundancy, diversity and automatic handover mechanisms can help maintain essential services and support recovery."
+        }
+      ]
+    },
+    {
+      "question": "Why does Frank describe software as both a problem and a solution for critical infrastructure?",
+      "options": [
+        {
+          "text": "Software can introduce new vulnerabilities while also enabling monitoring, vulnerability detection and automated recovery.",
+          "correct": true,
+          "feedback": "Exactly! Software introduces new dependencies and potential vulnerabilities, but it can also improve system visibility, enable automated recovery and help detect emerging threats. The cybernetic challenge is to understand and manage this balance."
+        },
+        {
+          "text": "Software improves operational efficiency but has little influence on system resilience.",
+          "correct": false,
+          "feedback": "Software can play a significant role in resilience through monitoring, automated handover and system recovery, as well as introducing new vulnerabilities."
+        },
+        {
+          "text": "Software-based systems are easier to secure because their behaviour is fully predictable.",
+          "correct": false,
+          "feedback": "Complex software systems can contain hidden vulnerabilities and dependencies, making their collective behaviour difficult to predict."
+        },
+        {
+          "text": "Software reduces the need for coordination between infrastructure operators.",
+          "correct": false,
+          "feedback": "Increasing software dependence and connectivity can make coordination between operators and other stakeholders even more important."
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <noscript>
+    <p>This quiz needs JavaScript to reveal questions and answer feedback interactively.</p>
+  </noscript>
+</div>
+
+```
+
+
+## Transcript
+
+<details class="transcript-toggle" tabindex="0">
+<summary>Open transcript</summary>
+<div class="transcript-content">
+
+
+Sungyeon: 
+So today I am very delighted to welcome Professor Frank den Hartog, Research Chair in Critical Infrastructure at the University of Canberra. His research focuses on the challenges of managing critical infrastructure in an increasingly interconnected world. Welcome, Frank!
+
+Frank: 
+Thank you for having me. It's an honour.
+
+Sungyeon: 
+Thank you so much for your time to do this with me. I am very looking forward to exploring cybersecurity, cascading failures and resilience with you over the next half an hour or so. But before we dive into the nitty-gritty of the technical side of things, I'd like to start with the very basics. So every day, we rely on electricity, telecommunications, transport and digital services. But I guess we rarely stop to think about the enormous infrastructure that makes all of this possible. So my first question is, what makes an infrastructure critical? How did you come to study these systems?
+
+Frank: 
+So you thought that was an easy question to start with? It's not! It's interesting because this type of infrastructure has been around for maybe 200 years now. But it's only since 10, 15 years that we really start talking about critical infrastructure as a concept. And if you look up definitions, so a good definition is provided by the Critical Infrastructure Security Centre of the Department of Home Affairs. We have that. And when you look it up, you find a very, very long sentence actually. And if I would summarise it, it's basically all infrastructure, in case its availability is being degraded, that would have a significant impact on our society. And that immediately begs the question, like, is it about the infrastructure or, as you said before, about actually the services that the infrastructure support? If it's not about the availability of the infrastructure, it's about providing availability of those services on a minute-by-minute basis, because that's how much dependent our society have become of those.
+
+Sungyeon: 
+Exactly. Was there any kind of special motivation for you to pursue this kind of career in researching this kind of domain?
+
+Frank: 
+Well, I had a long history in telecommunications in Europe before coming to Australia 10 years ago. And I've seen that transformation of a telecommunication network just being there for landline telephony into something becoming much more complicated and complex, supporting many, many more services. And at the same time, still having that function of supporting critical communication services for, say, 000 purposes. And so I thought that was really fascinating how everything changed in those 30 years. And so here in Canberra I got the opportunity to make that a topic of my study and to start a group on that.
+
+Sungyeon: 
+Right. I think you just mentioned about some of the changes in that kind of infrastructure domain. So could you walk us through how the ways we design, operate, and govern these systems have changed over time.
+
+Frank: 
+Lots of things have changed. Probably the biggest change is the role that IT and software and digital communication have taken a role in how we design and operate and manage that infrastructure. And that in a changing business landscape where critical infrastructure is not per definition governed as a government body, as an independent or private organisation. And that in an increasingly globalising economy where all those critical infrastructures also have become dependent on each other and on what happens in other countries. And where operators started focusing on just their core task and outsourcing everything else to a supply chain. 
+When I started in telecommunication, a typical example was AT&T in the US. They offer telephony to the customers, but they operated the network, they provided the service. They also did all the research themselves, and they provided and built all the hardware themselves. They did everything in the whole chain. And that started by government regulation, which I'm pretty sure we'll discuss later. That started to fall apart and the company was separated in different sub-companies and a competition was being introduced. And that was the model for many other telecommunication service providers to operate in other countries and also other critical infrastructure providers. Railways, utilities and all went through that same change of system.
+
+Sungyeon: 
+I see. So the systems, such a complex system becomes more and more modular, being part of the bigger system, etc.
+
+Frank: 
+Correct.
+
+Sungyeon: 
+That's how it all changed.
+
+Frank: 
+So for monolithic systems, we go to modular systems. For modular systems, we go to systems of systems. And from systems of systems, we go to globally connected, organically grown systems of systems that span multiple domains.
+
+Sungyeon: 
+Exactly. As you just described, I think they are only becoming more and more interconnected, or even hyper-connected, shaped in part by decades of business decisions in such a way. Right. 
+So on one hand, if we think about connections, connecting different systems can make them more efficient and enable all sorts of new capabilities with so-called network effects. But on the other hand, those same connections can also make them more vulnerable to failure, right? So, I imagine there's something of a double-edged sword here. How can a seemingly local failure at one point cascade through a much larger system? And what exactly determines whether that failure remains contained or spreads?
+
+Frank: 
+That's a million-dollar question. It's really the core of the research that I'm doing at the moment in various different use cases. But look, the root cause of cascading failure in many ways is the fact that we lost visibility and control over that large system of systems, particularly those dependencies are often not known. And if they are unknown, it's very hard to quantify them. So the global systems of systems is now a collection of individual systems that are individually often well-designed and have high availability.
+
+Sungyeon: 
+That's right, yeah.
+
+Frank: 
+But the dependencies are much less known. And so that creates on a level of systems of systems that creates things like single point of failures that nobody knows because from every single IT system you don't see them. It creates things like large positive feedback loops where effects amplify each other through the system. It creates multiplying effects where a simple failure then exponentially multiplies itself through the whole network. So there's a whole bunch of effects that we only start understanding now. And some are we need to be able to find them, get them under control, quantify them, put in circuit breakers, get rid of the single point of failures. There's lots of work to do before we can really say that we minimised the chance of these failures to happen to something which is acceptable to all stakeholders.
+
+Sungyeon: 
+Yeah, absolutely. Then it does make me wonder whether identifying all the interdependencies or relationships between system components can then lead us to find a way of regulating the whole system safely? Like, so just to rephrase my question, if we find a mathematical form of those, form of describing such relationships between components of a system, then can we safely govern the whole system?
+
+Frank: 
+I don't think so.
+
+Sungyeon: 
+Still, there is still something.
+
+Frank: 
+I think models will work to find and optimise the real systems up to a certain level. But we, just like 100% cybersecurity doesn't exist, 100% resilience doesn't exist either. I am already happy if all stakeholders agree with each other to which level we have minimised the chance of large failures. And also that when something happens, have we invested enough in the resilience measures? And do we also know who is going to pay for the recovery?
+
+Sungyeon: 
+That's right, yeah.
+
+Frank: 
+So there's a lot of things that need to be worked out on this one. And we only started with that. And I firmly believe that the type of modelling that also happens here in the School of Cybernetics is going to be a very important part of the solution, but only a small part still.
+
+Sungyeon: 
+So reflecting on some of the recent incidents, such as Microsoft service outage and the US ground stop for flights, we've seen such major disruptions a lot of times from the past. Could you tell us a little bit about what we have experienced so far and what have changed and what is still really, really challenging to change?
+
+Frank: 
+Yeah. So when I talk to critical infrastructure operators in general, they typically highlight 5 types of failures, they are very aware that they need to deal with and minimise the effect on it. The first one, the first two ones are probably, that's business as usual for them, which would be things like natural disasters and military defence. And the three new ones are much more related to IT, cybersecurity, and cascade failures. Those are the new ones that came up in the past 30 years. And when it's about IT and communications, the examples that you just gave was the outlook failure and also the grounding of the US flights. They're typical examples of where the large IT systems had a single point of failure. Nobody really realised that they were there. And then something failed. It's typically triggered by somebody trying to change something. So you try to upgrade even if it's a small module, something goes wrong and then it spreads to the whole country. It's typically how these three things happen. Cybersecurity is when a malicious intent is involved. So when something bad is triggered, ransomware attacks, for instance, are still a big issue in critical infrastructure. And lastly, indeed, the cascading failures that we were discussing. The last three are really new. And critical infrastructure providers trying to trying to grapple with that we don't have the tools yet, and we as academics we have a huge opportunity to help them with those new types of threats.
+
+Sungyeon: 
+Yeah, indeed. So, even though their immediate causes might be different, do these kinds of events reveal about the deeper vulnerabilities of modern infrastructure?
+
+Frank: 
+I think so. There's a couple of things I'm a bit worried about. I still see that all these events are being discussed and treated in isolation. There are not many people who say, okay, look, these types of failures are happening more and more. Is there something more structural and deeper behind it?
+
+Sungyeon: 
+Yeah, right, yeah.
+
+Frank: 
+I'm quite upset with the discussion in the industry and in the media still staying quite superficial and not asking for the deeper reasons, the deeper vulnerabilities behind it. Particularly because, as I tried to explain before, it’s that there are more commonalities between these failures than you think. On the surface, they look different. In the essence, they are not; Very similar. And that's something I already noticed, particularly after the CrowdStrike event in 2024, which was massive. It was a global scale. And although I think nobody died directly because of this event, the financial and other damage of that event was, bigger than we've ever seen before. And then after that, we just went on as nothing has happened.
+
+Sungyeon: 
+Yeah, exactly.
+
+Frank: 
+I thought, "huh?!"
+
+Sungyeon: 
+And also, even if we find a way to fix that kind of problem at the point of incident, I don't know whether there has been any kind of reports of using that solution to prevent any kind of to-be-bigger or a really serious problem.
+
+Frank: 
+No. So often the discussion then goes through like, oh yeah, we had to test a bit of software better. Yeah, sure. But there’s a way more than this. So I agree with you. It does reveal many deeper vulnerabilities.
+
+Sungyeon: 
+I see. Yep.
+
+Frank: 
+And some of the we already discussed before. But it's only a few people who really realise that this is something we need to be looking at in a more fundamental way.
+
+Sungyeon: 
+To take it more seriously.
+
+Frank: 
+Yeah, exactly.
+
+Sungyeon: 
+Yeah, interesting. Just out of curiosity, in terms of collective intelligence or in terms of using collective intelligence, has there been any kind of approach of using general public's engagement to tackle this kind of problem. Say, there might be some software or an online platform which is designed to have public's participation to tweak this and that to see or simulate a system and identify some of the failure points, etc.
+
+Frank: 
+I haven't seen that before. It could be a good idea. That said, I think the problem is probably too complicated for that. One reason is that what we're talking about here is, I would guess, a typical cybernetic system where it's not just about technology, it's also about regulation. It's about business and business cases. It's about the society is large of what we find important. And it's about natural defence. It has all these different sides. And it will need input from all these different stakeholders. So it's a complex systems engineering question, I would say systems of systems engineering question, as well as a difficult regulation and political question. And it really goes back to the deepest question of what are those critical services that we as a society find critical and depend on? And may even different from maybe different from country to country and from culture to culture. Some cultures probably think that social media has become a critical service and other cultures will be less the case. 
+But so, I would expect at least on that level of society a clear discussion about, okay, what are these critical services that we really rely on? And what is the infrastructure that needs to be protected to protect the availability of those services? And how do we organise the operation and the design and the management of that critical infrastructure. A typical example is, let's say, the Telsa outage earlier this year. And it's only after an outage happens that then the discussion is largely about 000. So, but then I would have, I would like to see that discussion before an outage happens about, okay, what is really the critical service that we need to have that infrastructure to support? And for telecommunications, apparently, it's largely about 000. Well, then you can start a discussion with all the stakeholders about, okay, what do we do if we find it important to find to keep telecommunications as a private enterprise, what do we need to do as a society from a technology perspective, et cetera, to take at least care that that critical service gets to an availability level of say 5 nines, 99.999%, which means not more than 5 minutes of outage per year, which sounds to me like acceptable for 000 services. And other services can then have a lesser availability. But that discussion – we need to have that.
+
+Sungyeon: 
+I see. Even before having a critical, like serious incident. 
+
+Frank: 
+Correct. And then, after we have the discussion on an expert level, that's probably then the moment where you can start involving the wider public.
+
+Sungyeon: 
+To inform them. 
+
+Frank: 
+Correct. 
+
+Sungyeon: 
+Yeah, exactly. Yeah, I am totally with you. And I guess we can also talk about cybersecurity in that kind of perspective. So when it comes to cybersecurity, we often understand it as preventing attacks or keeping intruders out in advance. And as an aside, many people mistake the School of Cybernetics as a department dedicated to cybersecurity, although it's actually much more than that.
+
+Frank: 
+Fascinating! The term “cybernetics” is much older than the term “cybersecurity”.
+
+Sungyeon: 
+Exactly. That's right. So I wonder if it's possible to design systems that remain functional even when components fail or security is compromised. So what does resilience mean in practice?
+
+Frank: 
+I actually finished a body of research on exactly that question and published a white paper on that last week. And What we see with critical infrastructure operators is that often resilience is the last thing they think about. So we researched a whole bunch of use cases in the past and then looked at the investments that happened after an event happened, like Colonial Pipeline or Optus Outage or a CrowdStrike. And we see that by far most investments go into preventative measures. Prevent from happening before. And much less so into resilience, where we define resilience as everything you do after an event has a success. And what you want to do is you want to minimise the impact of the event, and you want to minimise the duration of that event before you come back online.
+So there are many ways which you then can invest in resilience. And it's a hard question because in many ways, you are investing in things like redundancy, diversity, automatic handover, and ... 
+
+Sungyeon:  
+Probably delivering services. 
+
+Frank: 
+Yeah, so the focus in the end should be on at least delivering that critical service onto a minimum level. And as I said before, one first needs to have a discussion about what that means. Otherwise, you don't know what to design on. So imagine that you would say, okay, I want to have at least 000 going. Then you can start thinking about, okay, what does it mean for extra investments that I need to do in redundancy, in diversity, into additional capacity, into handover mechanisms, whatever. And then you have to start a discussion on, okay, what does it mean in terms of costs and how, as a society, are we going to collectively bear those costs? So you get that discussion and it will be a political discussion too. Because from a commercial perspective, you're investing in a lot of additional capacity, which you're hardly ever going to use. So from an accountancy perspective, that actually doesn't really look good on your sheets.
+
+Sungyeon: 
+Yeah, unfortunately.
+
+Frank: 
+You see? So that's what makes resilience a much broader cybernetic discussion in my perspective. And we only come to start having that discussion now.
+
+Sungyeon: 
+Yeah, right. So many critical infrastructures are expected to deliver essential services for the public good, yet, as you just pointed out, they're also operated under commercial pressures. So how do we reconcile short-term incentives for efficiency and profitability with the long-term need for reliability and resilience?
+
+Frank: 
+To be honest, that's probably the question that I find it hardest to answer. The easy answer would probably be, you know, you have to design a mechanism of accountability.
+
+Sungyeon: 
+Accountability.
+
+Frank: 
+Yeah. But for long-term investments and long-term effects, it's very hard to do. Because people come, people go; organisations come, organisations go. It's going to be very hard to build a mechanism of accountability for something that's a long-term investment for the good of society. So, I'm pretty sure in all these discussions that I suggested that we should have as a society, that will probably be the hardest one. That said, you know, well, we people have been very resilient.
+
+Sungyeon: 
+Yeah, true.
+
+Frank: 
+As a society, we are dealing with much harder problems, even just like climate change, which is a very typical one.
+
+Sungyeon: 
+And pandemics?
+
+Frank: 
+The pandemics; a pandemic is a good one because how do you, up to a certain level, prevent pandemics from happening, but also put in a resilience for when pandemics happen, because they will happen, and somehow put in that long-term resilience in society. It's hard to do. And as I said, climate change is another one. You see that as a global community, we sort of slowly work away towards something that we can work with. And I guess this critical infrastructure, these will be similar discussions. And probably somewhat easier because in most ways they will, there is an international and global component to them, as we've seen with, say, particularly the CrowdStrike event. But I think in most ways it's a national discussion rather than an international discussion.
+
+Sungyeon: 
+So in my view, AI, automation and increasingly software-defined infrastructure promise to make systems smarter and more adaptive. So, do you see these developments primarily as opportunities for greater resilience or more of something that could introduce new forms of dependence and systemic risk?
+
+Frank: 
+So, I've been... that question is being asked quite often, and the short answer is "software is a problem and software is a solution". And so, yes, with every function you add in software or not to an existing system or systems or systems, you will add another vulnerability and another attack factor. I mean, that's impossible to prevent. But at the same time, software can also be used to find vulnerabilities, automatic resilience and automatic system healing, monitoring and observability of your system, etc. So, the decision you make is always a balance in terms of its benefit, the benefits that sovereignty provides versus the vulnerabilities and the threats that you introduce. 
+The key message I want to provide today is that it's all about being on top of this. So, knowing what the benefits are and also knowing what your threats are, stay in control of them, put in mitigating measures, compensating measures, resilience, preventative, whatever, but at least, stay on top of it and be able to communicate it towards stakeholders so that everybody is on the same page on this one and has an agreement. I also think, and that's another message I try to convey, is that for this type of applications, for critical services, critical infrastructure, we need to change the way we produce, test and implement software. Because in the past, it's mostly about time to market, more features, convenience, costs, reuse of existing modules, and much less so on secure coding, on stability. The idea was always if something wrong with the software, we will patch it later. But that doesn't hold anymore, particularly not with AI. We haven't talked about AI yet. And particularly not with AI on the horizon where AI will be able to find those vulnerabilities much quicker than we can patch.
+
+Sungyeon: 
+Exactly.
+
+Frank: 
+So, this is really a call to the software industry and the IT industry to start, particularly when it comes for to implementations in critical infrastructure to spend more efforts and more resources on security and availability and stability and quality in general.
+
+Sungyeon: 
+Yeah, absolutely. And I think you just highlighted the importance of being informed of, say, what we are doing well and also where the vulnerabilities are lying. And especially with the advent of high performing AI, we are often facing with some of those ignorant issues that have been well-hidden, but poof! Surfacing out by using AI. So, for instance, one of the recent incidents was about PHP. So could you tell me a little bit about that?
+
+Frank: 
+PHP is, I find it an example of something broader. When I teach my students at the University of Canberra, one of the exercises I always give them is, you know, taking an operating system, any operating system you like. Look up how many millions of lines of code are in there, or a good estimate of it. You typically talk about 10s of millions or so. And now look up how many coding mistakes there are typically for every thousand lines of code, which is about 10. People have done research on this. So then you can make an estimate about how many coding mistakes there are probably somewhere in one of those operating systems. Then look up in the CVE database about how many vulnerabilities have been found. And what you find is just a percent or something. It's a very small portion of the amount of coding mistake. And not every coding mistake leads to a vulnerability, but many of them do. So it gives you an idea about how many of those vulnerabilities are still in any software package, take PHP, but anything larger too. How many vulnerabilities are in there that actually nobody has found yet? And now with AI, those vulnerabilities are found one after the other very fast. And I think it's a good thing. It confronts us with the fact that over those past decades we have built up such a technical depth on software that's not really fit for purpose anymore, that there's now an increased urge into modernising our whole IT estate to IT that's more secure, more stable and higher quality, etc. So, I'm an optimist in that sense. I'm optimist that the problems that we always knew were there are now really being exposed, and I think that will help us in increasing the urgency to get rid of all legacy and end-of-life systems, because we know that they're so insecure we can't patch them fast enough anymore.
+
+Sungyeon: 
+Yeah, thank you so much for your insightful advice. 
+
+
+ </div>
+</details>
+
+
+:::
