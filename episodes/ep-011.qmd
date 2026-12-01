@@ -2,7 +2,7 @@
 title: "Critical Infrastructures: Cascading Effects and Resilience"
 subtitle: "Exploring cybersecurity, hidden interdependencies and the challenges of building resilient critical infrastructure in a hyperconnected world."
 date: "2026-12-01"
-image: "../assets/img/Ep011_Thumbnail.png"
+image: "../assets/img/Ep11_Thumbnail.png"
 categories: [critical infrastructure, cybersecurity, systems of systems, cascading failures, resilience]
 comments: false
 ---
