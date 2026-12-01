@@ -5,7 +5,7 @@
     ],
     "episodes.qmd": [
       "episodes/ep-00[7-9].qmd",
-      "episodes/ep-010.qmd",
+      "episodes/ep-01[0-1].qmd",
       "episodes/ep-00[1-6].qmd"
     ]
   }
